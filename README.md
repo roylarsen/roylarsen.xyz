@@ -1,6 +1,6 @@
 # Web Presence on *.roylarsen.xyz
 
-The goal of this is to eventually have this be automated and deployed to DigitalOcean via Github Actions
+The blog is built into a container image by GitHub Actions (`.github/workflows/blag.yaml`) and runs on the homelab k3s cluster behind a Cloudflare Tunnel. Deployment is managed by Flux in [roylarsen/infra](https://github.com/roylarsen/infra). The former DigitalOcean App Platform deployment was decommissioned in December 2026.
 
 ## Roadmap
 

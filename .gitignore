@@ -11,3 +11,6 @@
 # python build artifacts
 __pycache__/
 *.pyc
+
+# Pelican build output (built in the container image)
+blag/output/
